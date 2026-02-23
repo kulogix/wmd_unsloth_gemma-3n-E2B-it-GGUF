@@ -1,0 +1,1112 @@
+{
+  "version": 5,
+  "generator": "model-packager v4.5.0",
+  "created": "2026-02-23T07:38:04Z",
+  "chunk_size": 20000000,
+  "files": {
+    "chat_template.jinja": {
+      "size": 1626,
+      "sha256": "ac03dcb3b09726f1e50ac55ae58fc8d5930eadc3b3a12cb04286dc1d82ac8001",
+      "cdn_file": "chat_template.jinja",
+      "shards": null
+    },
+    "config.json": {
+      "size": 4254,
+      "sha256": "11c9aa9516fdfc9d16bf0d5f8a0ff4c53d3789aad479760d489714b0c48db3cb",
+      "cdn_file": "config.json",
+      "shards": null
+    },
+    "gemma-3n-E2B-it-Q4_K_M-00001-of-00005.gguf": {
+      "size": 88312768,
+      "sha256": "622c8199acccda2d2e411888e7c2199bdc3201f7262f38f104db0ebd3b42eeaf",
+      "cdn_file": null,
+      "gguf_source": "gemma-3n-E2B-it-Q4_K_M.gguf",
+      "shards": [
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00001-of-00005.gguf.shard.000",
+          "offset": 0,
+          "size": 20000000,
+          "sha256": "1ca3d2188cc27983663f4d14267bcd6c64a819647bbd6def3a4b1498669346a1"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00001-of-00005.gguf.shard.001",
+          "offset": 20000000,
+          "size": 20000000,
+          "sha256": "02ad253928739116b331cc477b52e94474cb9ac7a16456d6f1aef97ce37ee28e"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00001-of-00005.gguf.shard.002",
+          "offset": 40000000,
+          "size": 20000000,
+          "sha256": "cf092805572b2fa8e4e82efa938f52cfc794734de0ff90cff4c5a7d5941e31a7"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00001-of-00005.gguf.shard.003",
+          "offset": 60000000,
+          "size": 20000000,
+          "sha256": "6b84ca2555d0446f2baf310090da73ebce8464ade5851c919c853811d1b536d9"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00001-of-00005.gguf.shard.004",
+          "offset": 80000000,
+          "size": 8312768,
+          "sha256": "33ccb3346142d64d0339ef0a60ed664839adf9311474f5f9ba6448021e47a1a6"
+        }
+      ]
+    },
+    "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf": {
+      "size": 1509949632,
+      "sha256": "c6b7429a0b165b8f94700541ceb993850856274afe734cf33c07a774e58df3be",
+      "cdn_file": null,
+      "gguf_source": "gemma-3n-E2B-it-Q4_K_M.gguf",
+      "shards": [
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.000",
+          "offset": 0,
+          "size": 20000000,
+          "sha256": "f019d38b672625f2c158b7bfd9bf354544cc4b463292a29f0965c62d36d40bfb"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.001",
+          "offset": 20000000,
+          "size": 20000000,
+          "sha256": "e5326850e84ccbfc6fe21eaf52b262da44d292f96ea5a823331d03cb482cb3db"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.002",
+          "offset": 40000000,
+          "size": 20000000,
+          "sha256": "eb3e9ad56ae108854f3fd7dc210bd807a4055da6d94adf2d38a7492aa722d4ba"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.003",
+          "offset": 60000000,
+          "size": 20000000,
+          "sha256": "767620d29dd4b6b4064b2b39379960632ad54c6a674663408c7690fbb9192be3"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.004",
+          "offset": 80000000,
+          "size": 20000000,
+          "sha256": "6a4ec033f9408a4030092211c66454ec8b045e077daf186ef00e0370bf13d9e1"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.005",
+          "offset": 100000000,
+          "size": 20000000,
+          "sha256": "84170c2a0861f72dc77125897379dc3a591072c3ca0a6faa6af5a5f7df9ba3c6"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.006",
+          "offset": 120000000,
+          "size": 20000000,
+          "sha256": "7b2eb3b0de570414b3d3019d480387930c822aee8ecc389a887eddcb2b5a89b5"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.007",
+          "offset": 140000000,
+          "size": 20000000,
+          "sha256": "afd37aa3f58de099abb868cf8d32dea96ce184734d1ca14cbcfaf3ba1472973a"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.008",
+          "offset": 160000000,
+          "size": 20000000,
+          "sha256": "d4eb4ec3e1f80932c3b720f8faa1e7059f9078afadc9f518f9580eed05172f40"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.009",
+          "offset": 180000000,
+          "size": 20000000,
+          "sha256": "ba45f64350a76a6544c95245c5ca2b890e5b08efd1e0947cde4910b53d508e20"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.010",
+          "offset": 200000000,
+          "size": 20000000,
+          "sha256": "69b8b9d36db52a5d914c05fab2a234a0c81a75574458c6019180bc7bf3688e49"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.011",
+          "offset": 220000000,
+          "size": 20000000,
+          "sha256": "3a78b9c9bc63575a0390f83545f27da16642c535baabac26423d50654629b39e"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.012",
+          "offset": 240000000,
+          "size": 20000000,
+          "sha256": "7efa7bffe790263ea05030e52d3d597442f321d1defa60a105afdc1a48400143"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.013",
+          "offset": 260000000,
+          "size": 20000000,
+          "sha256": "00f69f78923c5ae943b19cbddff9575b41eb527bf4d8bd1cb7161e0c07bb7265"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.014",
+          "offset": 280000000,
+          "size": 20000000,
+          "sha256": "cd0935352a7ac2648f6c8d0cedf52a7fe283b105e9702b5df291b9d2cc33db88"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.015",
+          "offset": 300000000,
+          "size": 20000000,
+          "sha256": "9f42dc13d47276b37023e25ff4e7572ef242e3652bc6e76cb5934ce22e8fb449"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.016",
+          "offset": 320000000,
+          "size": 20000000,
+          "sha256": "504818e2506b708d1ea39a2e71c56ad2a1baaae1032dc20d6df8506359a72a8d"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.017",
+          "offset": 340000000,
+          "size": 20000000,
+          "sha256": "21e069f1f06fad1b43098ac4ea8e74b6156a7757d5adfbc71434b523b69b0a9e"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.018",
+          "offset": 360000000,
+          "size": 20000000,
+          "sha256": "6c163c543bb46726df3984dfddcc1bcdafdec3c3c019bf6b3394486582c5521e"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.019",
+          "offset": 380000000,
+          "size": 20000000,
+          "sha256": "9b03e18efd0ad2ca95e7f47c31477674d2bae9459c2f10cd8799d3cd9de92479"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.020",
+          "offset": 400000000,
+          "size": 20000000,
+          "sha256": "c3590ed1c06da30c2013754159ccfdc19effab78dcd1efbd816551024eaa0f20"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.021",
+          "offset": 420000000,
+          "size": 20000000,
+          "sha256": "ba8f51d8324ea3b62394ee6f8b99a3cfe022fe2426301b1a494879a4c6d7f21d"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.022",
+          "offset": 440000000,
+          "size": 20000000,
+          "sha256": "89f0dd204bb1d7b481f2a4513a1d081e68d08ad7a359528d18a33bcdf20b4e5c"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.023",
+          "offset": 460000000,
+          "size": 20000000,
+          "sha256": "72c418f9e90ab675d5c76b1ccfc8e634e13202061c60fd967cc9efd468fb96b4"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.024",
+          "offset": 480000000,
+          "size": 20000000,
+          "sha256": "2f2024884bbf1f096368e3373a460df17ed3ea8eff290f4c97ced091874933af"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.025",
+          "offset": 500000000,
+          "size": 20000000,
+          "sha256": "3b9d20a78aaa0fb8477768a6ddcef9f719646d570e0f77b54262cac0734ec30e"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.026",
+          "offset": 520000000,
+          "size": 20000000,
+          "sha256": "39d82c6ed6092bce92205adb654c0d03d670477546cc1a3478bc26e0775881fd"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.027",
+          "offset": 540000000,
+          "size": 20000000,
+          "sha256": "1828842d8ff9597b1b23e81f2b6b25f8192dfa561a1b30c9ad4367f028043df1"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.028",
+          "offset": 560000000,
+          "size": 20000000,
+          "sha256": "e89e7493f45f2294bbb623e9a23d21efe591c0ee481135dc00f4ddefa8e8a287"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.029",
+          "offset": 580000000,
+          "size": 20000000,
+          "sha256": "d748908a7b9a9812f6ce7c9a8e71a67b80806997110312090e6dcb8c56fee20b"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.030",
+          "offset": 600000000,
+          "size": 20000000,
+          "sha256": "d846b95c3fc17caf5328ccb27906ca00919c44c6b67644fcfa84d0eb4c2a24a5"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.031",
+          "offset": 620000000,
+          "size": 20000000,
+          "sha256": "870895d4eb0d8de7b0a73e0af26daf8c00a4e73cbef94f85ba4da1e2900fa8ed"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.032",
+          "offset": 640000000,
+          "size": 20000000,
+          "sha256": "2f38cf88cbe21531797188ea618d1a20794f5f087cbd8fcbe2d5bed3be99767d"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.033",
+          "offset": 660000000,
+          "size": 20000000,
+          "sha256": "fd31b2f7ff538fa36cd98e4e7579481eb8d2edb88c61385fa1233afc17f12532"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.034",
+          "offset": 680000000,
+          "size": 20000000,
+          "sha256": "ee8dbba32058bca21821c90a526272463dba3137bb03f9a3610b6b309846e595"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.035",
+          "offset": 700000000,
+          "size": 20000000,
+          "sha256": "e9c9ebd9486f1768cc325dd7dd4cb8c917737edc20e6ab7fb04ddce4482eaca0"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.036",
+          "offset": 720000000,
+          "size": 20000000,
+          "sha256": "e676ba22f22f6d1bcbae6bcfb8f8d6c490a2ff50149245d417cefef3c1fa6de7"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.037",
+          "offset": 740000000,
+          "size": 20000000,
+          "sha256": "39402ab763a7a4fb9bdcbcfd327c3e69e8ed2c0178953503441964efc02dc295"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.038",
+          "offset": 760000000,
+          "size": 20000000,
+          "sha256": "3f53cbaa21488711002cb899e761ef176cc276d9f986969b8a2b8da6645d98ee"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.039",
+          "offset": 780000000,
+          "size": 20000000,
+          "sha256": "b975a890bce014620981d0a110897cd7ecab35f46ec030b28c3a015f3cc704cb"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.040",
+          "offset": 800000000,
+          "size": 20000000,
+          "sha256": "934ce7df78858ec048e6e09be44ed6ae5daac283376c727cfc4610e086fa8e2b"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.041",
+          "offset": 820000000,
+          "size": 20000000,
+          "sha256": "3cc608502816b1ab231a7f9fe995eeadb4182d98967705eb8ed520deded54281"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.042",
+          "offset": 840000000,
+          "size": 20000000,
+          "sha256": "06712d1449e2aa6e61fcea7302d35bce323dc8db526d275c2abd3268ad6a0d57"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.043",
+          "offset": 860000000,
+          "size": 20000000,
+          "sha256": "be4404d0df0ba446b2809b9b5f74a220f0afc524e4c7ef46ce73e6fbbca7d96c"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.044",
+          "offset": 880000000,
+          "size": 20000000,
+          "sha256": "6bfd31e35b4a1d2f693b768776890973edd6d395787e6bb54b8f38c895c4154d"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.045",
+          "offset": 900000000,
+          "size": 20000000,
+          "sha256": "7669293087f5ed00161ac7b6c3bfa24d1ae5a6d37612b94fc975869a6381967c"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.046",
+          "offset": 920000000,
+          "size": 20000000,
+          "sha256": "e8925d59eb3c4973e9307f25aba7452119c39d9f305ef89b6e8a7b2fcbf8dfb4"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.047",
+          "offset": 940000000,
+          "size": 20000000,
+          "sha256": "dc85cbc83d6e4b149690477cc14091ef78bf0a20c09ab30e1f01886c072ea93f"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.048",
+          "offset": 960000000,
+          "size": 20000000,
+          "sha256": "1342b1156d3f2056da557bb203d12dc1107ed0cb795e2648aebb08d020085cd5"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.049",
+          "offset": 980000000,
+          "size": 20000000,
+          "sha256": "de1e6195f4d016d3a863f34cf37803d35384546dd3b4ec917faebe1098aa3390"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.050",
+          "offset": 1000000000,
+          "size": 20000000,
+          "sha256": "26a2c520819b76c193acda4efd43af8afb733f36302a8064e6a2f071e1c27999"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.051",
+          "offset": 1020000000,
+          "size": 20000000,
+          "sha256": "93c5a1952bc97790f56a8f6f209538dde9dd38e32a5fc68198e50f75b5ee81bb"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.052",
+          "offset": 1040000000,
+          "size": 20000000,
+          "sha256": "9eaaaab3bbac6a518757c3ea7f5005dd28020cd86332b371e3fb7c7b840e9a5e"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.053",
+          "offset": 1060000000,
+          "size": 20000000,
+          "sha256": "ed611566909dcbc8be0a40e71c6fb54e9c2351c2892def0e39f3818168b82f67"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.054",
+          "offset": 1080000000,
+          "size": 20000000,
+          "sha256": "15d7b41243924478d7a3c7861e73518e9954d6c05f9bd12eb8d12011c1a5080f"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.055",
+          "offset": 1100000000,
+          "size": 20000000,
+          "sha256": "8dc73f057d4ac05ecc73ed955fbd0779baac33eebd6643812dbfcdeb82bc237a"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.056",
+          "offset": 1120000000,
+          "size": 20000000,
+          "sha256": "fdb2a457e5a83739463f15bede7faa4f9856ce228bc90b6549676f4e2c6ea531"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.057",
+          "offset": 1140000000,
+          "size": 20000000,
+          "sha256": "5013b4329d78b0fa1ccc3e529bc5a18581dba8051eecfcc7bdec9f1858568141"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.058",
+          "offset": 1160000000,
+          "size": 20000000,
+          "sha256": "ccf1df6962fe055bfdfed8bd3cfe6af3a3ee00e3fef76c150b6fceb8c2a88b93"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.059",
+          "offset": 1180000000,
+          "size": 20000000,
+          "sha256": "ff6e7aec22bb0a65551c4165afc2c3fd12ba6f07ee484fbff060b540baa8266c"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.060",
+          "offset": 1200000000,
+          "size": 20000000,
+          "sha256": "9d7e781c6db8aac53669405ca5ce4dd07ce6a858fa4a11afe03ede00bcc33c81"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.061",
+          "offset": 1220000000,
+          "size": 20000000,
+          "sha256": "f50215f5cbc80b9c1b2b07b1bc9d11bef96564ceba35426fb727dc18d2f85cbe"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.062",
+          "offset": 1240000000,
+          "size": 20000000,
+          "sha256": "9ab68d44410d04d0485e61041aca23c976c5a2d4cd5409a6f8aa2b6cd16c4663"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.063",
+          "offset": 1260000000,
+          "size": 20000000,
+          "sha256": "a3f7db4da7d08dd92affb5234d69e7802ded77cf3720ca4ce07d48be29268ff6"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.064",
+          "offset": 1280000000,
+          "size": 20000000,
+          "sha256": "ceab02866066ee1937942b69db14c9bb086d6e69443b1011a5243ac4d322de58"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.065",
+          "offset": 1300000000,
+          "size": 20000000,
+          "sha256": "c73eb0078494591ef1f62af0b6916e2ef9be21d6205a24bf3a0f65e6a23a51e5"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.066",
+          "offset": 1320000000,
+          "size": 20000000,
+          "sha256": "ee94f5e124dfdcfe43ca39bf7d957fdcd10e93002bf11c2da8a268ea324f8ec3"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.067",
+          "offset": 1340000000,
+          "size": 20000000,
+          "sha256": "73e95e933fe363f8d3e6e14bb9fa3eb51466a7386c1e00b24998f2487a6dbbb9"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.068",
+          "offset": 1360000000,
+          "size": 20000000,
+          "sha256": "1b1845474579a40a234c3de2ad365a9b295a7617f2b1967a3bfd30ce624da649"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.069",
+          "offset": 1380000000,
+          "size": 20000000,
+          "sha256": "3bd4749495390b513a5b58f63e9d42a8636faf7a662987ce52cc77bc5a98d272"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.070",
+          "offset": 1400000000,
+          "size": 20000000,
+          "sha256": "1ec7525d95eaa46112f4e953465689e4526cd127f402e8c90a51e86491d1d5e9"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.071",
+          "offset": 1420000000,
+          "size": 20000000,
+          "sha256": "fcdc1f933b2e3f094138140901cdb1bedd330883805e8a6f7439386cd4622756"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.072",
+          "offset": 1440000000,
+          "size": 20000000,
+          "sha256": "f97f8133da7a32bbea1165be9ae39db519a2f7f8c45e27d482b9024c7c6fc7d4"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.073",
+          "offset": 1460000000,
+          "size": 20000000,
+          "sha256": "6ef088e3da11cf46909d515df394ec65633d4b769a77a4fbf3e7c66deadb9d5e"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.074",
+          "offset": 1480000000,
+          "size": 20000000,
+          "sha256": "589467441d893de2d0d8ef9294a8842b96f8406ca338ca9a2c0ae72bc9391f26"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf.shard.075",
+          "offset": 1500000000,
+          "size": 9949632,
+          "sha256": "51d312bbdb161e949c13645f3b2181328711672f77075cca193c7c4e787e5fc9"
+        }
+      ]
+    },
+    "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf": {
+      "size": 499038048,
+      "sha256": "b8b2904b60fc347abf52e8e0d7856a274020f7299198b6c4528acc60dac46c7d",
+      "cdn_file": null,
+      "gguf_source": "gemma-3n-E2B-it-Q4_K_M.gguf",
+      "shards": [
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.000",
+          "offset": 0,
+          "size": 20000000,
+          "sha256": "ce6305d6efce861d15a843785477108adbf243d162d7ea46daac8bbd074a4f42"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.001",
+          "offset": 20000000,
+          "size": 20000000,
+          "sha256": "9d36d9f4b9343a68c5cf0e8ec6acc901f8385f431862bd2fc31fbe1d21f7517a"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.002",
+          "offset": 40000000,
+          "size": 20000000,
+          "sha256": "1c500a03c181f5ed286dc56a4fb9d0c34e629189788c66562ee3e6520ece7329"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.003",
+          "offset": 60000000,
+          "size": 20000000,
+          "sha256": "d4a104b4bf57f08419650bf7f38c404e0c057bd529dd3b94269e8564a1849c85"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.004",
+          "offset": 80000000,
+          "size": 20000000,
+          "sha256": "381b6ec97cac7c24b6063e88eba2ed1b30f9c1c0da8001b360b19fcd79d05f90"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.005",
+          "offset": 100000000,
+          "size": 20000000,
+          "sha256": "4a17edae5b6a8b5233277cf53bd10bef591cdd2a97adb51d2b6bb00d9f3af38f"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.006",
+          "offset": 120000000,
+          "size": 20000000,
+          "sha256": "2160da135d8744553ea455ba1853152b3955c22cb14829bf322d7a8cb8c67e44"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.007",
+          "offset": 140000000,
+          "size": 20000000,
+          "sha256": "bb17c3289af408a496122cddfb65efe9535bd29bb97b525db70091560aac6875"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.008",
+          "offset": 160000000,
+          "size": 20000000,
+          "sha256": "f7930d8253074b76212623649d382c22590f2e320cabbaee423fb92f4599a1a7"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.009",
+          "offset": 180000000,
+          "size": 20000000,
+          "sha256": "34151143c3ec10e2f18987d8189937eb3478a9fed147bfb2a113125cc952e106"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.010",
+          "offset": 200000000,
+          "size": 20000000,
+          "sha256": "ae5c6910237b326fbb7006f1fc07c5ff4781750d41b88bd0c139a17fa26263f4"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.011",
+          "offset": 220000000,
+          "size": 20000000,
+          "sha256": "19d004dd299ed6a72bbe18db391e2331335c79ce5c2373e22c8c7c522659fae1"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.012",
+          "offset": 240000000,
+          "size": 20000000,
+          "sha256": "464972ca57edad8ae3ddf17d09982ab1f1a1c35c57f227afbd5122bbc2cba72f"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.013",
+          "offset": 260000000,
+          "size": 20000000,
+          "sha256": "0aba068ff5235d13903cbb2c501794ddd331ed27e3f1a9a8365db1e54ed32f3e"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.014",
+          "offset": 280000000,
+          "size": 20000000,
+          "sha256": "f7a271d1f2bf845a0073babee6d9469be36b3f19bdda9f7c6f84d6a5b20586d6"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.015",
+          "offset": 300000000,
+          "size": 20000000,
+          "sha256": "599897596705fb6247ff58bf1b153273f5a81fedeb750e303d16683096877dd5"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.016",
+          "offset": 320000000,
+          "size": 20000000,
+          "sha256": "946784e033b72d2a3dd2c3c2b5cb880b7cbe3bddeb8fb17b63e154e056c32324"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.017",
+          "offset": 340000000,
+          "size": 20000000,
+          "sha256": "bf57d4c4f7062ed83800afa128461a70cffb14fbf1f7bd7ef993ac339c219512"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.018",
+          "offset": 360000000,
+          "size": 20000000,
+          "sha256": "96473c26e50eb36934d4c84824c85b5cd6e605e4cedd0aaebb2ede35c27210fd"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.019",
+          "offset": 380000000,
+          "size": 20000000,
+          "sha256": "cd92a6e7feec159c99abed85d3f1771e4d7aa98f6329855c9b69a78209d67efa"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.020",
+          "offset": 400000000,
+          "size": 20000000,
+          "sha256": "1bbaf4a003aa88d805856e0142f561ca39ba98b7e671dbfd0678b2452069d91d"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.021",
+          "offset": 420000000,
+          "size": 20000000,
+          "sha256": "820c3f81513e1ed90bad4cbf4fb0954efd7650ac49226b33d7139dab42480c51"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.022",
+          "offset": 440000000,
+          "size": 20000000,
+          "sha256": "a5053a12b7218bfa60fa7c3890abed6c1c7fa32067017457bd030ad81946052b"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.023",
+          "offset": 460000000,
+          "size": 20000000,
+          "sha256": "862150c3a17147cc00e06434c767c9f71e4a5b30908a184e7e91e79b0f9fba76"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf.shard.024",
+          "offset": 480000000,
+          "size": 19038048,
+          "sha256": "5e067b9d0f46a1dc6606ddf291b2269b75bfae63fd7f236e2501431f78d8c0fc"
+        }
+      ]
+    },
+    "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf": {
+      "size": 492471168,
+      "sha256": "6cc5bedfec7c988165abbeee22e3ceccf84cba2bf2f0853482cc450be387e34b",
+      "cdn_file": null,
+      "gguf_source": "gemma-3n-E2B-it-Q4_K_M.gguf",
+      "shards": [
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.000",
+          "offset": 0,
+          "size": 20000000,
+          "sha256": "4e1e101c04e8613fa2119c31ad3e1e78b1cb2e10487a918628e212f3547db023"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.001",
+          "offset": 20000000,
+          "size": 20000000,
+          "sha256": "f03a6afa1b8ac21b955bd506925991221735927c9d510b549381dfd25f14460d"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.002",
+          "offset": 40000000,
+          "size": 20000000,
+          "sha256": "ad06fbe93f56ebb3b6747089059705e910b0b82d8dbed09c747fef840caa9e5f"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.003",
+          "offset": 60000000,
+          "size": 20000000,
+          "sha256": "f6ee6c2374b04343dab32243d4a2acf8cba18074b7376c7625dd4ed8a47288bb"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.004",
+          "offset": 80000000,
+          "size": 20000000,
+          "sha256": "2111a4fce6d37c3c215294d34599a7ebe911fb0ac095d4dd5f00d971dec1ee50"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.005",
+          "offset": 100000000,
+          "size": 20000000,
+          "sha256": "04c99a822b63c0e43fc723889b7b032a2259307b593337b47beb6db13ee34d30"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.006",
+          "offset": 120000000,
+          "size": 20000000,
+          "sha256": "d471feb8a0d30698f452c0755ad3319f22d9881d1865d0c86101bb74cdc01ad9"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.007",
+          "offset": 140000000,
+          "size": 20000000,
+          "sha256": "073a208cc4a41d5d0626d408c06e67401e0d5e926d175321157c4eab6711507e"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.008",
+          "offset": 160000000,
+          "size": 20000000,
+          "sha256": "9f8e34e8946fa2859966234077c571d051b34ab44e7d8dab8c94eb59d3083601"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.009",
+          "offset": 180000000,
+          "size": 20000000,
+          "sha256": "22ffb0d306789ff1d656cf9035e001fe09135a6e8bef259845ebc8a9f7222a29"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.010",
+          "offset": 200000000,
+          "size": 20000000,
+          "sha256": "db70ff6b53d016bf322c139d14ca90eb4853018e7be04a0af25b9c41164e1a78"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.011",
+          "offset": 220000000,
+          "size": 20000000,
+          "sha256": "5375f898a6be82dba1c86fbb71672e347af1a8b83ab1af12e9a5dff6e3a36304"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.012",
+          "offset": 240000000,
+          "size": 20000000,
+          "sha256": "df06ac4858362a086153815ae69db8f5527396554acfdc28ee4a7c0b990de13a"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.013",
+          "offset": 260000000,
+          "size": 20000000,
+          "sha256": "65f6fb680e29199b4b601a006374df9e471491fd981e238f69c3e49f051b4c5e"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.014",
+          "offset": 280000000,
+          "size": 20000000,
+          "sha256": "0a2d28b8a66455e0f34fd34c090ccfd6473cff6c17da6b6de265bdbd66aaed8b"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.015",
+          "offset": 300000000,
+          "size": 20000000,
+          "sha256": "0b8e96ff867dc7e72aaa89eecf32ee19e91cd4e94228566e3dbbd74690ccfca7"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.016",
+          "offset": 320000000,
+          "size": 20000000,
+          "sha256": "11d9cd5c45c269f99725a9c14607f1f648390eea0fc688f8214afbad39f831c3"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.017",
+          "offset": 340000000,
+          "size": 20000000,
+          "sha256": "8e362755a17564767079139b3acf0fe1e0284151723377fe409e9700ad949db3"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.018",
+          "offset": 360000000,
+          "size": 20000000,
+          "sha256": "72b6d77546f21bc6947758c554044f43a6cd1438fa42f499aeee1dce068fb568"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.019",
+          "offset": 380000000,
+          "size": 20000000,
+          "sha256": "ca2757849ca94c6a979885d41ad2fd027cd4e4c6a127682fae78b2c1c0d34421"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.020",
+          "offset": 400000000,
+          "size": 20000000,
+          "sha256": "d18f34e98dfee1e287b0df3e90d6438f50d2ea54f4ea26fca4b34fe852ec7cbf"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.021",
+          "offset": 420000000,
+          "size": 20000000,
+          "sha256": "3bfab9572650882b613e4279e3afb8f5dc43a026161c10bac9ba7539b7a7d0c1"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.022",
+          "offset": 440000000,
+          "size": 20000000,
+          "sha256": "3b8b86dfa39c428a70dfca99b8e34ada5354360d27faf483923d36fe57d2ba08"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.023",
+          "offset": 460000000,
+          "size": 20000000,
+          "sha256": "ca2dd336133232789d13880af8fa4f4924b1992f40919decb3b68838f75343d7"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf.shard.024",
+          "offset": 480000000,
+          "size": 12471168,
+          "sha256": "a790d8bc8895dc49d1a21a74b0a2a0b2e36e3ee2121dd00edbc7a6e4e5b61b79"
+        }
+      ]
+    },
+    "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf": {
+      "size": 437110816,
+      "sha256": "33f6d280f9507da6716a41152d625f518ac680386d032dda9a0de74a348e397f",
+      "cdn_file": null,
+      "gguf_source": "gemma-3n-E2B-it-Q4_K_M.gguf",
+      "shards": [
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.000",
+          "offset": 0,
+          "size": 20000000,
+          "sha256": "a6d85e9e027a1377fb04862a4bfb7a905d5483a42cd01ae2bc411580d0622362"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.001",
+          "offset": 20000000,
+          "size": 20000000,
+          "sha256": "719b3edd0d996f2b32d16e20909e3c21a53e056e59bf5eb8bf176eb4242c88fc"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.002",
+          "offset": 40000000,
+          "size": 20000000,
+          "sha256": "9fc79add295cf0b580b9e4116f0c9724f0046c610be8893742c1a552fd5e933e"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.003",
+          "offset": 60000000,
+          "size": 20000000,
+          "sha256": "a6460b3f6a251696191081433830285afb8d2037fc1d7dac33927a6d0d3c077a"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.004",
+          "offset": 80000000,
+          "size": 20000000,
+          "sha256": "147885b30ec2e4278a31fa8036dfe78f46e307bfa2ea86dec9e315c822e1e3fd"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.005",
+          "offset": 100000000,
+          "size": 20000000,
+          "sha256": "5959c304fbc166258b10a3dee3fc7b2be1368e8de7ebd550435f25d914ef3bdb"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.006",
+          "offset": 120000000,
+          "size": 20000000,
+          "sha256": "4811b43c92fbc38c771ad0c0068a44ec8e5fa37dd5548adf01f660e6af42586a"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.007",
+          "offset": 140000000,
+          "size": 20000000,
+          "sha256": "1747c66a33edd7b7596d07a3b6403fca9e74764485315a862ecdbc992e23e499"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.008",
+          "offset": 160000000,
+          "size": 20000000,
+          "sha256": "277f5190f31b597d0bfb62afe4e58479975f5ffacdfef3efb54a1c50788c77ba"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.009",
+          "offset": 180000000,
+          "size": 20000000,
+          "sha256": "b8026bdc1a2bdf0df7eba35bea57732968676d5ffeb416ea86077863c218a2bf"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.010",
+          "offset": 200000000,
+          "size": 20000000,
+          "sha256": "a5c0313d2e1b41f27cfc7460c1f8b05dad80c8cae2e9558a93696bf4bd1d119c"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.011",
+          "offset": 220000000,
+          "size": 20000000,
+          "sha256": "57e3ec7c2287466f5f967b79df8def8f0ce0b122a0dcf95b8b5c3320859cc65a"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.012",
+          "offset": 240000000,
+          "size": 20000000,
+          "sha256": "57422f441d49fbeaf4ec0b3ac600b6a4b88434de1c4defb83c39778569b6b2b8"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.013",
+          "offset": 260000000,
+          "size": 20000000,
+          "sha256": "e9a15b5df3d80e2c5d2664ab256c9df0c9c08f8d7473ae42526866f0f3079d15"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.014",
+          "offset": 280000000,
+          "size": 20000000,
+          "sha256": "108efb33ee74f634a2b3d635bf2098a0ce1b4302763b746075700cfb61cd708c"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.015",
+          "offset": 300000000,
+          "size": 20000000,
+          "sha256": "fab926d8d930fbf8be77048ec10dec1dbd76dbf6c325bf0ba6045297b1351965"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.016",
+          "offset": 320000000,
+          "size": 20000000,
+          "sha256": "8d28879e62658a069cca644b3e340c1f7072232defafad9d20091187f97c55f7"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.017",
+          "offset": 340000000,
+          "size": 20000000,
+          "sha256": "ecc15487fd1e1e7b467832740e8859a50f7b2b4c701b5d30459fa229df90b8ee"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.018",
+          "offset": 360000000,
+          "size": 20000000,
+          "sha256": "79ec4a70e5f2ac0fa90281b0994e32fd5de6e6fbb805b1929b82b10c181d9762"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.019",
+          "offset": 380000000,
+          "size": 20000000,
+          "sha256": "38e8adbc7a053ad02f936212f433d5bd64ef85268908913106440b40e7c27e33"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.020",
+          "offset": 400000000,
+          "size": 20000000,
+          "sha256": "60993b8261c71e4b855f25923f3d2df98a7ea3a9e8c6b2a0d27efe805c6739d8"
+        },
+        {
+          "file": "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf.shard.021",
+          "offset": 420000000,
+          "size": 17110816,
+          "sha256": "98ba3b7ab699263abb62efee6944bc196cd6bd2d91e5b73515d46f2c0da117ae"
+        }
+      ]
+    },
+    "generation_config.json": {
+      "size": 215,
+      "sha256": "9daf81b0069ea14070fc340e4bf853dc92b4606a08d1ed69e8e7c5c539a527c5",
+      "cdn_file": "generation_config.json",
+      "shards": null
+    },
+    "imatrix_unsloth.dat": {
+      "size": 3084401,
+      "sha256": "e72b5463ed7db6e3037180f2a2311b3fd853850562895458b3c2f7a2f4cd5e16",
+      "cdn_file": "imatrix_unsloth.dat",
+      "shards": null
+    },
+    "model.safetensors.index.json": {
+      "size": 159338,
+      "sha256": "fe8e7ef5c6a18f62cbba65e6516c4ebd33fa4a360e7e3930cb87fdbc97cf00b3",
+      "cdn_file": "model.safetensors.index.json",
+      "shards": null
+    },
+    "notebook.ipynb": {
+      "size": 3919090,
+      "sha256": "1fef0275bc9d922b74df944aba0b1e67cd33a6112cfa75ccd9fa6d4ee08d6658",
+      "cdn_file": "notebook.ipynb",
+      "shards": null
+    },
+    "params.txt": {
+      "size": 174,
+      "sha256": "d9bbc8a9130c040ef24d09a9432d8e4ab11a53b51d84d157add7f18f932b0732",
+      "cdn_file": "params.txt",
+      "shards": null
+    },
+    "preprocessor_config.json": {
+      "size": 1152,
+      "sha256": "11095f6c6ae656b75111647e5885715470e8e0a2ad0905ac18e37703bb1fcdc1",
+      "cdn_file": "preprocessor_config.json",
+      "shards": null
+    },
+    "processor_config.json": {
+      "size": 98,
+      "sha256": "a9619bc49d78e910ce7f0fa723d461bb5f6088916b131bbb1d67c6631dc55f4a",
+      "cdn_file": "processor_config.json",
+      "shards": null
+    },
+    "README.md": {
+      "size": 26739,
+      "sha256": "11c5c02650ee0d35b45b2e234820162bac592a00f14d9d49bafcef6c9c506a76",
+      "cdn_file": "README.md",
+      "shards": null
+    },
+    "special_tokens_map.json": {
+      "size": 769,
+      "sha256": "d0585986e1fa2764eb2ca29cd854da40478d804a9953ba2e2c1c682d1428adc6",
+      "cdn_file": "special_tokens_map.json",
+      "shards": null
+    },
+    "template.txt": {
+      "size": 358,
+      "sha256": "e0a42594d802e5d31cdc786deb4823edb8adff66094d49de8fffe976d753e348",
+      "cdn_file": "template.txt",
+      "shards": null
+    },
+    "tokenizer_config.json": {
+      "size": 1202311,
+      "sha256": "53f610f9a24692d444ab7f64b9b6ac07b0edabca6b15bb530d1b056bd36bc6e2",
+      "cdn_file": "tokenizer_config.json",
+      "shards": null
+    },
+    "tokenizer.json": {
+      "size": 33442559,
+      "sha256": "c4c19736bf24d1c6805cf49340e31bd02c70fb7857a2cb31065c90c2b5719c4e",
+      "cdn_file": null,
+      "shards": [
+        {
+          "file": "tokenizer.json.shard.000",
+          "offset": 0,
+          "size": 20000000,
+          "sha256": "9a34a639b76f3aee0665ad43aef6cf62f8d643b691c69ea6c48aea42cfae9322"
+        },
+        {
+          "file": "tokenizer.json.shard.001",
+          "offset": 20000000,
+          "size": 13442559,
+          "sha256": "71b02ea33bc79690e5cba6b7d522d662d6420ba08225f0be73b1765b3a4d1d42"
+        }
+      ]
+    },
+    "tokenizer.model": {
+      "size": 4696020,
+      "sha256": "ea5f0cc48abfbfc04d14562270a32e02149a3e7035f368cc5a462786f4a59961",
+      "cdn_file": "tokenizer.model",
+      "shards": null
+    }
+  },
+  "gguf_metadata": {
+    "gemma-3n-E2B-it-Q4_K_M.gguf": {
+      "classification": "llm",
+      "architecture": "gemma3n",
+      "quantization": "Q4_K_M",
+      "tensor_count": 5,
+      "gguf_version": 3,
+      "name": "Gemma-3N-E2B-It",
+      "context_length": 32768,
+      "embedding_length": 2048,
+      "block_count": 30,
+      "head_count": 8,
+      "head_count_kv": 2,
+      "vocab_size": 262144
+    }
+  },
+  "manifests": {
+    "q4_k_m": {
+      "files": [
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "gemma-3n-E2B-it-Q4_K_M-00001-of-00005.gguf",
+        "gemma-3n-E2B-it-Q4_K_M-00002-of-00005.gguf",
+        "gemma-3n-E2B-it-Q4_K_M-00003-of-00005.gguf",
+        "gemma-3n-E2B-it-Q4_K_M-00004-of-00005.gguf",
+        "gemma-3n-E2B-it-Q4_K_M-00005-of-00005.gguf",
+        "generation_config.json",
+        "imatrix_unsloth.dat",
+        "model.safetensors.index.json",
+        "notebook.ipynb",
+        "params.txt",
+        "preprocessor_config.json",
+        "processor_config.json",
+        "special_tokens_map.json",
+        "template.txt",
+        "tokenizer.json",
+        "tokenizer.model",
+        "tokenizer_config.json"
+      ],
+      "size": 3073421536
+    }
+  }
+}
